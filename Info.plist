@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleExecutable</key><string>Resim</string>
+<key>CFBundleIdentifier</key><string>com.gurayyilmaz.resim</string>
+<key>CFBundleName</key><string>Resim</string>
+<key>CFBundleDisplayName</key><string>Resim</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleShortVersionString</key><string>1.0.0</string>
+<key>CFBundleVersion</key><string>1</string>
+<key>CFBundleIconFile</key><string>Resim</string>
+<key>CFBundleDevelopmentRegion</key><string>tr</string>
+<key>LSMinimumSystemVersion</key><string>13.0</string>
+<key>NSHighResolutionCapable</key><true/>
+<key>LSApplicationCategoryType</key><string>public.app-category.photography</string>
+<key>CFBundleDocumentTypes</key><array><dict>
+	<key>CFBundleTypeName</key><string>Resim</string>
+	<key>CFBundleTypeRole</key><string>Viewer</string>
+	<key>LSHandlerRank</key><string>Alternate</string>
+	<key>LSItemContentTypes</key><array>
+		<string>public.image</string>
+		<string>public.jpeg</string>
+		<string>public.png</string>
+		<string>public.heic</string>
+		<string>public.heif</string>
+		<string>com.compuserve.gif</string>
+		<string>public.tiff</string>
+		<string>com.microsoft.bmp</string>
+		<string>org.webmproject.webp</string>
+		<string>com.microsoft.ico</string>
+		<string>public.jpeg-2000</string>
+		<string>public.avif</string>
+		<string>com.truevision.tga-image</string>
+	</array>
+</dict></array>
+<key>NSDesktopFolderUsageDescription</key><string>Resim, aynı klasördeki diğer resimleri gösterebilmek için Masaüstü klasörüne erişim ister.</string>
+<key>NSDocumentsFolderUsageDescription</key><string>Resim, aynı klasördeki diğer resimleri gösterebilmek için Belgeler klasörüne erişim ister.</string>
+<key>NSDownloadsFolderUsageDescription</key><string>Resim, aynı klasördeki diğer resimleri gösterebilmek için İndirilenler klasörüne erişim ister.</string>
+<key>NSRemovableVolumesUsageDescription</key><string>Resim, harici disklerdeki resimleri gösterebilmek için erişim ister.</string>
+<key>NSNetworkVolumesUsageDescription</key><string>Resim, ağ disklerindeki resimleri gösterebilmek için erişim ister.</string>
+</dict></plist>
